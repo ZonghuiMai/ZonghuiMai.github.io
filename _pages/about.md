@@ -85,40 +85,6 @@ Multimodal Representation and Reasoning, Embodied and Physical AI
 
 <span class='anchor' id='works'></span>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IJMS</div><img src='images/physical_c.png' alt="Constitutive Modeling" width="100%"></div></div>
-
-<div class='paper-box-text' markdown="1">
-
-[An Artificial Neural Networks Framework for Constitutive Modeling Enhanced by Multi-stage Thermodynamic Constraints](files/Manuscript_MTCNN.pdf)
-
-**Zhen Wang**, Chen Zhang, **Zonghui Mai**, Meng Wang, Xiaoqiang Chen, Yaqi Yi, Huifang Chen
-
-*International Journal of Mechanical Sciences* - Under Review (Manuscript: SUBMIT2IJMS-D-25-09869)
-
-- To address the problem of insufficient physical consistency in data-driven constitutive models, we constructed a multi-stage physical-constraint learning framework.
-- The first and second laws of thermodynamics were incorporated into training as data constraints and network structural constraints.
-- Comprehensive evaluation on material mechanics tasks demonstrates improved performance, stability, and physical consistency.
-
-</div>
-</div>
-
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">IJCAI-ECAI</div><img src='images/stimuli_r.jpg' alt="Visual Sentiment Analysis" width="100%"></div></div>
-
-<div class='paper-box-text' markdown="1">
-
-[Multi-level Context-aware Reasoning for Enhancing Visual Sentiment Analysis: Decoding Image-Inherent Sentiment-Stimuli](files/MCRStimuli.pdf)
-
-**Zonghui Mai**, **Rui Li**, Shuhao Wu
-
-*IJCAI-ECAI 2026 Main Track* - Under Review (Submission ID: 5266)
-
-- Addressed problems in Visual Emotion Analysis tasks such as dispersed emotional cues and insufficient cross-modal semantic alignment.
-- Proposed a multi-level context-aware reasoning and multimodal fusion method for enhanced emotion representation.
-- Achieved SOTA performance on multiple datasets through text modality integration and multimodal modeling.
-
-</div>
-</div>
-
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Survey / Notes</div><img src='images/3methods.jpg' alt="Visual Emotion Analysis Survey" width="100%"></div></div>
 
 <div class='paper-box-text' markdown="1">
