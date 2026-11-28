@@ -174,10 +174,6 @@ Multimodal Representation and Reasoning, Embodied and Physical AI
 - **Robot:** Galaxea R1Pro
 - **VLA Benchmark:** RoboCasa365, RoboTwin2.0, RoboDojo, LIBERO
 - **VLA:** π0.5 (real & sim), π-FAST (sim), Diffusion Policy (DP) (real & sim), SmolVLA (sim), VLA-Adapter (sim)
-- **[Duolingo English Test (DET)](files/DuolingoEnglishTest.pdf):** 110 (Overall); Literacy 110, Comprehension 115, Conversation 110, Production 85
-- **Languages:** Mandarin (Native), Cantonese (Native), English (Fluent)
-- **Saxophone:** Awarded First Prize in Instrumental Group A at the 7th Guangdong University Students' Art Exhibition
-- **English Debate:** Won Second Prize at the 2024 Guangdong International Speech and Debate Championship and Shantou Intercollegiate English Debate Competition; Won Second Prize in the 5th FLTRP English Debate Novice Championship
 
 # References
 
