@@ -28,7 +28,7 @@ My research interests include multimodal representation and reasoning, embodied 
 
 Multimodal Representation and Reasoning, Embodied and Physical AI
 
-# Education
+# EDUCATION & WORK EXPERIENCE
 
 <span class='anchor' id='education'></span>
 
@@ -43,17 +43,21 @@ Multimodal Representation and Reasoning, Embodied and Physical AI
 - Deep Learning Summer Programme
 - Cumulative GPA: 3.9/4.00
 
+**SLAI & HKUST** | 10 Jul 2026 — Present
+
+- Research Assistant (RA), Advisor: Prof. Ziqi Wang
+
 # Research Experience
 
 <span class='anchor' id='research-experience'></span>
 
-**ProcessVLM: Long-Horizon Robot Process Understanding for VLA Data Curation** | SLAI & HKUST
+**RoboSift: An Open Data Processing Pipeline for Raw Robot Data** | SLAI & HKUST
 
 *Research Intern, Advisor: Prof. Ziqi Wang* | 10 Jul 2026 - Present
 
-- Built a long-video preprocessing pipeline for VLA data curation, using a VLM to perform temporal subtask segmentation and semantic labeling on raw multi-view robot episodes. Integrated task-schema constraints, entity grounding, and persistent SAM 3.1 tracking to produce structured data with persistent entity associations, subtask boundaries, and process-state labels.
-- Developed ProcessVLM based on Qwen3-VL-8B to jointly predict events, temporal boundaries, task phases, outcomes, entity states, task progress, and executable subtasks. Introduced a history branch and gated memory module to model long-term process states across temporal windows.
-- Designed a closed-loop ProcessVLM-π0.5 integration framework that conditions the action policy on entity states, task progress, failure signals, and replanning cues. Proposed staged joint training to reduce invalid actions and improve long-horizon task success under dynamic subtask ordering and failure recovery.
+- Developed a fully automated, scalable data processing pipeline for raw robot data requiring no human intervention, motivated by the observation that training data quality is a key determinant of robotic policy performance.
+- Built two complementary pipelines: an **annotation pipeline** for success assessment, subtask segmentation, and retry detection; and a **quality assessment pipeline** for evaluating action quality and filtering low-quality data.
+- Evaluated the pipelines' impact on downstream VLA performance in **RoboCasa365 simulation** and on the **Galaxea R1Pro robot**: downweighted low-quality samples and retry segments during training, and designed a **System 2 framework** that uses subtask and success information to guide the VLA during execution. Experiments show performance improvements in both simulated and real-world settings.
 
 **Multi-level Context-aware Reasoning and Multimodality for Visual Emotion Analysis** | Shantou University, China
 
