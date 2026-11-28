@@ -167,10 +167,13 @@ Multimodal Representation and Reasoning, Embodied and Physical AI
   </div>
 </div>
 
-# English Test & Additional Skills
+# Skills
 
 <span class='anchor' id='english-test--additional-skills'></span>
 
+- **Robot:** Galaxea R1Pro
+- **VLA Benchmark:** RoboCasa365, RoboTwin2.0, RoboDojo, LIBERO
+- **VLA:** π0.5 (real & sim), π-FAST (sim), Diffusion Policy (DP) (real & sim), SmolVLA (sim), VLA-Adapter (sim)
 - **[Duolingo English Test (DET)](files/DuolingoEnglishTest.pdf):** 110 (Overall); Literacy 110, Comprehension 115, Conversation 110, Production 85
 - **Languages:** Mandarin (Native), Cantonese (Native), English (Fluent)
 - **Saxophone:** Awarded First Prize in Instrumental Group A at the 7th Guangdong University Students' Art Exhibition
