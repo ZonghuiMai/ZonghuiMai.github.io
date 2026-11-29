@@ -34,12 +34,35 @@
 }
 
 .masthead__menu {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
 
   ul {
     margin: 0;
     padding: 0;
     clear: both;
     list-style-type: none;
+  }
+}
+
+.lang-toggle {
+  flex-shrink: 0;
+  margin-left: 1em;
+  padding: 0.35em 1em;
+  font-family: $sans-serif-narrow;
+  font-size: 0.95em;
+  font-weight: 700;
+  color: #2563eb;
+  background: #fff;
+  border: 2px solid #2563eb;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease;
+
+  &:hover {
+    background: #2563eb;
+    color: #fff;
   }
 }
 
