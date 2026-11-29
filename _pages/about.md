@@ -86,7 +86,7 @@ Embodied AI; VLA Models; Robot Data; Multimodal Learning
 - 深度学习暑期项目
 - GPA：3.9/4.00
 
-**SLAI & HKUST** | 2026 年 7 月 10 日 - 至今
+**深圳河套学院（SLAI）& 香港科技大学（HKUST）** | 2026 年 7 月 10 日 - 至今
 
 - 研究助理（RA），导师：Ziqi Wang 教授
 
@@ -336,7 +336,7 @@ Embodied AI; VLA Models; Robot Data; Multimodal Learning
 *Lecturer, Department of Computer Science and Technology, Shantou University, Shantou, China*
 
 - E-mail: ruili@stu.edu.cn
-- [Shantou University - Personal Page](https://www.stu.edu.cn/cmac/info/1451/5301.htm) | [Google Scholar](https://scholar.google.com/citations?user=V9oO4oMAAAAJ&hl=en)
+- [Shantou University - Personal Page](https://www.stu.edu.cn/cmac/info/1451/5301.htm) \| [Google Scholar](https://scholar.google.com/citations?user=V9oO4oMAAAAJ&hl=en)
 
 **Ziqi Wang**
 
@@ -363,7 +363,7 @@ Embodied AI; VLA Models; Robot Data; Multimodal Learning
 *汕头大学计算机科学与技术系 讲师*
 
 - 邮箱：ruili@stu.edu.cn
-- [汕头大学 - 个人主页](https://www.stu.edu.cn/cmac/info/1451/5301.htm) | [Google Scholar](https://scholar.google.com/citations?user=V9oO4oMAAAAJ&hl=en)
+- [汕头大学 - 个人主页](https://www.stu.edu.cn/cmac/info/1451/5301.htm) \| [Google Scholar](https://scholar.google.com/citations?user=V9oO4oMAAAAJ&hl=en)
 
 **Ziqi Wang**
 
