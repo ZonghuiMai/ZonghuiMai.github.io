@@ -38,6 +38,11 @@
   align-items: center;
   justify-content: space-between;
 
+  nav {
+    flex: 1;
+    min-width: 0;
+  }
+
   ul {
     margin: 0;
     padding: 0;
