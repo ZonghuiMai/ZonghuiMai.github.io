@@ -65,6 +65,20 @@ Some examples:
 1. If you change the source code of the website, the livereload server will automatically refresh.
 1. When you finish the modification of your homepage, `commit` your changings and `push` to your remote REPO using `git` command.
 
+### 下次本地启动（本项目实测可用）
+
+```bash
+# 首次或依赖有变化时先装依赖（已装可跳过）
+bundle install
+
+# 启动本地预览（自动刷新），然后打开 http://127.0.0.1:4000
+bundle exec jekyll serve --livereload
+```
+
+> 若提示 `Could not find 'bundler' (2.2.19)`，先执行：
+> `gem install --user-install bundler:2.2.19`
+> （依赖安装在 `vendor/bundle`，已在 `.gitignore` 中忽略，不会提交）
+
 # Acknowledges
 
 - AcadHomepage incorporates Font Awesome, which is distributed under the terms of the SIL OFL 1.1 and MIT License.
