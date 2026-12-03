@@ -66,6 +66,23 @@
         max-width: 100%;
         order: 1;
     }
+
+    .paper-box-gallery {
+        position: relative;
+        display: grid;
+        gap: 1.25rem;
+        width: 100%;
+        max-width: 400px;
+
+        a, img {
+            display: block;
+        }
+
+        img {
+            width: 100%;
+            height: auto;
+        }
+    }
     
     @include breakpoint($medium) {
         .paper-box-image{

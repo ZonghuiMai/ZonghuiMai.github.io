@@ -194,10 +194,13 @@ Embodied AI; VLA Models; Robot Data; Multimodal Learning
 
 <div class='paper-box'>
   <div class='paper-box-image'>
-    <div>
+    <div class="paper-box-gallery">
       <div class="badge">AI Learning System</div>
       <a href="https://github.com/Raymond-Mak/Black_Dog/">
         <img src='images/black-dog-framework.en.png' alt="Black Dog workflow: course materials, expert mental models, guided study, and adaptive practice with answer history" width="100%">
+      </a>
+      <a href="https://github.com/Raymond-Mak/Black_Dog/">
+        <img src='images/black-dog-modes.en.png' alt="Black Dog learning modes: Expert Mental Models and Final Exam, with a shared study, practice, and review loop" width="100%" loading="lazy">
       </a>
     </div>
   </div>
@@ -277,10 +280,13 @@ I used Black Dog to review *Algorithm Design and Analysis* in five days and scor
 
 <div class='paper-box'>
   <div class='paper-box-image'>
-    <div>
+    <div class="paper-box-gallery">
       <div class="badge">AI 学习系统</div>
       <a href="https://github.com/Raymond-Mak/Black_Dog/">
         <img src='images/black-dog-framework.en.png' alt="黑狗学习流程：课程材料、专家思维模型、引导式学习，以及结合答题历史的自适应练习" width="100%">
+      </a>
+      <a href="https://github.com/Raymond-Mak/Black_Dog/">
+        <img src='images/black-dog-modes.en.png' alt="黑狗的专家思维模型与期末考试两种模式，共用学习、练习和复习闭环" width="100%" loading="lazy">
       </a>
     </div>
   </div>
