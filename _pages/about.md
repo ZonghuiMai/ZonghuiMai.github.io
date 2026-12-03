@@ -192,6 +192,35 @@ Embodied AI; VLA Models; Robot Data; Multimodal Learning
 
 # Works
 
+<div class='paper-box'>
+  <div class='paper-box-image'>
+    <div>
+      <div class="badge">AI Learning System</div>
+      <a href="https://github.com/Raymond-Mak/Black_Dog/">
+        <img src='images/black-dog-framework.en.png' alt="Black Dog workflow: course materials, expert mental models, guided study, and adaptive practice with answer history" width="100%">
+      </a>
+    </div>
+  </div>
+
+  <div class='paper-box-text' markdown="1">
+
+[Black Dog: Expert Mental Models × AI-Powered Learning Loops](https://github.com/Raymond-Mak/Black_Dog/)
+
+**Zonghui Mai**
+
+*Personal Project / AI Learning System*
+
+- Developed an AI learning system inspired by an account of an MIT student's 48-hour study method. Black Dog extracts expert mental models from course materials to explain how experts frame problems, identify relevant variables, and reason through solutions, helping learners understand the underlying principles.
+- Automated the generation of illustrated learning sessions organized around these models. Each session progresses from foundational concepts to worked examples and applications, without manual content authoring or lesson sequencing.
+- Implemented an adaptive learning loop covering question generation, learner responses, grading, and answer history. The system uses past performance to identify gaps in understanding and generate targeted follow-up practice.
+- Integrated Top-K retrieval to ground Black Dog Assistant, learning sessions, and practice questions in relevant passages from user-provided materials, reducing the risk of hallucinations.
+- Designed Final Exam mode for university students. It generates an exam outline from the topics supplied by the learner, then uses that outline to guide mental models, learning sessions, practice questions, and tutor responses.
+
+I used Black Dog to review *Algorithm Design and Analysis* in five days and scored 95/100 on the final exam.
+
+</div>
+</div>
+
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">Survey / Notes</div><img src='images/3methods.jpg' alt="Visual Emotion Analysis Survey" width="100%"></div></div>
 
 <div class='paper-box-text' markdown="1">
@@ -245,6 +274,35 @@ Embodied AI; VLA Models; Robot Data; Multimodal Learning
 <div class="lang-zh" markdown="1">
 
 # 成果与作品
+
+<div class='paper-box'>
+  <div class='paper-box-image'>
+    <div>
+      <div class="badge">AI 学习系统</div>
+      <a href="https://github.com/Raymond-Mak/Black_Dog/">
+        <img src='images/black-dog-framework.en.png' alt="黑狗学习流程：课程材料、专家思维模型、引导式学习，以及结合答题历史的自适应练习" width="100%">
+      </a>
+    </div>
+  </div>
+
+  <div class='paper-box-text' markdown="1">
+
+[Black Dog（黑狗）：专家思维模型与 AI 学习闭环](https://github.com/Raymond-Mak/Black_Dog/)
+
+**Zonghui Mai**
+
+*个人项目 / AI 学习系统*
+
+- 受到“MIT 48 小时学习法”故事的启发，开发了以专家思维模型为基础的 AI 学习系统。黑狗从课程材料中提取专家分析问题的方法，解释如何识别关键变量并推导解决方案，帮助学习者理解知识背后的原理。
+- 基于思维模型自动生成图文并茂的学习课程（Learning Sessions），从基础概念逐步过渡到例题讲解与实际应用，课程内容与学习顺序均无需人工编排。
+- 实现自适应练习闭环，支持出题、作答、批改和答题历史记录。系统根据历史表现识别薄弱知识点，并据此生成后续练习。
+- 使用 Top-K 检索，从用户上传的材料中召回相关片段，为黑狗助教、学习课程和习题生成提供依据，降低模型幻觉风险。
+- 面向大学生备考设计期末考试模式，根据用户输入的考试范围生成大纲，后续思维模型、学习课程、习题和助教回答均以大纲为依据。
+
+我曾用黑狗在 5 天内复习《算法设计与分析》，并在期末考试中取得 95 分。
+
+</div>
+</div>
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">综述 / 笔记</div><img src='images/3methods.jpg' alt="视觉情感分析综述" width="100%"></div></div>
 
